@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<title>Приглашение</title>
+</head>
+<body style="font-family: Arial, sans-serif; text-align: center; padding-top: 50px;">
+<h2>Приглашение</h2>
+<button onclick="showMessage()">Показать фразу</button>
+<br><br>
+<div id="message" style="display:none; font-size: 20px; margin-bottom: 20px;">
+Маша, ты пойдешь со мной на свидание 02.06.2026г в 21-22:00 Паб
+</div>
+<div id="buttons" style="display:none;">
+    <button id="yesBtn" onclick="chooseYes()">Да</button>
+    <button id="noBtn" onclick="chooseNo()">Нет</button>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById('message').style.display = 'block';
+    document.getElementById('buttons').style.display = 'block';
+}
+
+function chooseYes() {
+    const yesBtn = document.getElementById('yesBtn');
+    yesBtn.textContent = "Буду ждать";
+    yesBtn.onclick = function() {
+        alert("Буду ждать");
+    };
+}
+
+function chooseNo() {
+    const noBtn = document.getElementById('noBtn');
+    noBtn.textContent = "Вас будут ждать";
+    noBtn.onclick = function() {
+        alert("Вас будут ждать");
+    };
+}
+</script>
+</body>
+</html>
